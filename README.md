@@ -48,11 +48,11 @@
 ## Education & certification
 
 - B.E., Electronics and Communication Engineering, Sri Sairam Institute of Technology, Chennai (2016)
-- Building Ambient Agents with LangGraph, LangChain Academy (2025)
+- Building with the Claude API, Claude Academy, Anthropic (2026) · [Verify](https://academy.claude.com/verify/a472d385a7119e6e040c0a84226a83d1)
+- Building Ambient Agents with LangGraph, LangChain Academy (2025) · [Verify](https://academy.langchain.com/certificates/qn5ayale94)
 - Generative AI Foundations, upGrad (2024)
 - Applied Data Science with Python Specialization, University of Michigan (2020)
-- Deep Learning, Data Science Academy (2020)
-- Data Science with Python, Data Science Academy (2019)
+- Applied Data Science, ML and Deep Learning with Python, Data Science Academy (2019)
 
 ---
 
