@@ -11,7 +11,7 @@
 
 ## Selected work
 
-### 🎓 AI-Powered E-Learning Platform · zero to one, sole developer
+### 🎓 AI-Powered E-Learning Platform · zero to one, core developer
 - RAG content engine in Python (FastAPI, PostgreSQL) generating context-aware learning content
 - Multi-agent pipelines for curriculum planning, lesson writing and AI course-video generation (Gemini, Veo, Google TTS/STT)
 - Hallucination controls: retrieval relevance checks, source-cited answers, explicit "not found" fallback
@@ -21,7 +21,7 @@
 - React + TypeScript learner modules: Study Planner, Courses, AI Chat, Notebook, Quiz, Flashcards
 - Docker FastAPI microservices on Cloud Run, CI/CD via Cloud Build and GitHub Actions, Stripe subscriptions, OAuth + JWT
 
-### 🚚 Fleet Operations Chatbot · 1,500+ vehicles, 33 clients
+### 🚚 Fleet Operations Chatbot
 - LLM assistant that lets fleet owners and CEOs query live trips, vehicles and drivers in plain language, by text or voice
 - Tenant-scoped, read-only queries: figures come from the data, not the model, and no client sees another's fleet
 - Being extended into Intelligent Transport Planning (trip planning, vehicle and driver allocation)
@@ -37,8 +37,8 @@
 | Period | Role |
 |---|---|
 | Mar 2023 – Present | **AI Engineer**, American Online Technological Systems (Remote) |
-| Jan 2021 – Feb 2023 | Career break: maternity and childcare |
-| Aug 2020 – Jan 2021 | **Software Developer**, Mamakalpa Healthcare: AI demand forecasting on a .NET ERP for 20 medical shops |
+| Aug 2021 – Feb 2023 | Career break: maternity and childcare |
+| Aug 2020 – Jul 2021 | **Software Engineer**, Mamakalpa Healthcare: AI demand forecasting on a .NET ERP for 20 medical shops |
 | Aug 2019 – Mar 2020 | **Data Science Intern**, Curvelogics, Trivandrum: anomaly detection on household water use |
 
 ## Tech stack
